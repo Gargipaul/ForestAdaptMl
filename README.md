@@ -39,3 +39,11 @@
 
 ## Notes
 - Toy ABM (no network). Tipping arises because benefits jump after the coalition crosses the threshold (0.55).
+
+  ## Run locally
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+jupyter notebook
+
