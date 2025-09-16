@@ -1,0 +1,3 @@
+,time_to_tip,avg_coalition_fraction,final_coalition_fraction,ever_tipped,post_tip_mean,last50_mean
+policy_mix_simple,46.0,0.504,0.5125,True,0.5753246753246753,0.57375
+baseline,,0.025375,0.05,False,,

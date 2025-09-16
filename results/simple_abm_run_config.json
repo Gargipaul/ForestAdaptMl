@@ -1,0 +1,14 @@
+{
+  "model": "simple_abm",
+  "N": 80,
+  "steps": 200,
+  "threshold": 0.55,
+  "keystone_frac": 0.28821010166335215,
+  "keystone_subsidy": 0.5413074694078951,
+  "diplomacy_step": 50,
+  "diplomacy_db": 0.3506596317568036,
+  "diplomacy_dc": 0.32048706708388575,
+  "cost": 0.4443156963830889,
+  "side_payment": 0.05875933980732356,
+  "beta": 10.0
+}

@@ -1,0 +1,16 @@
+{
+  "policy_mix_simple": {
+    "time_to_tip": 46,
+    "avg_coalition_fraction": 0.504,
+    "final_coalition_fraction": 0.5125,
+    "ever_tipped": true,
+    "post_tip_mean": 0.5753246753246753,
+    "last50_mean": 0.57375
+  },
+  "baseline": {
+    "time_to_tip": null,
+    "avg_coalition_fraction": 0.025375,
+    "final_coalition_fraction": 0.05,
+    "ever_tipped": false
+  }
+}
